@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "ja-a1-day25-s01",
+   "ja": "ちょっとまってください。",
+   "ar": "استنى شوية من فضلك",
+   "bytes": 16128
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "ja-a1-day25-s02",
+   "ja": "もういちどおねがいします。",
+   "ar": "تاني من فضلك",
+   "bytes": 15168
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "ja-a1-day25-s03",
+   "ja": "ゆっくりはなしてください。",
+   "ar": "اتكلم على مهلك",
+   "bytes": 17088
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "ja-a1-day25-s04",
+   "ja": "ここにすわってもいいですか。",
+   "ar": "ممكن أقعد هنا؟",
+   "bytes": 18624
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "ja-a1-day25-s05",
+   "ja": "まどをしめてもいいですか。",
+   "ar": "ممكن أقفل الشباك؟",
+   "bytes": 19584
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "ja-a1-day25-s06",
+   "ja": "てつだってもらえますか。",
+   "ar": "ممكن تساعدني؟",
+   "bytes": 15552
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "ja-a1-day25-s07",
+   "ja": "これをコピーしてください。",
+   "ar": "اعمل كوبي لده من فضلك",
+   "bytes": 15168
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "ja-a1-day25-s08",
+   "ja": "すみません、みちをきいてもいいですか。",
+   "ar": "لو سمحت، ممكن أسأل عن الطريق؟",
+   "bytes": 22272
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "ja-a1-day25-s09",
+   "ja": "もちろん、どうぞ。",
+   "ar": "أكيد، اتفضل",
+   "bytes": 17664
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "ja-a1-day25-s10",
+   "ja": "ありがとうございます、たすかりました。",
+   "ar": "شكراً، ساعدتني كتير",
+   "bytes": 22272
+  }
+ ]
+}

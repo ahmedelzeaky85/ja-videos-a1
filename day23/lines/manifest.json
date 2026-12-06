@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "ja-a1-day23-s01",
+   "ja": "きょうはうれしいです。",
+   "ar": "النهارده أنا مبسوط",
+   "bytes": 16704
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "ja-a1-day23-s02",
+   "ja": "ちょっとつかれました。",
+   "ar": "تعبان شوية",
+   "bytes": 13632
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "ja-a1-day23-s03",
+   "ja": "とてもたのしいです。",
+   "ar": "مبسوط جداً",
+   "bytes": 16128
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "ja-a1-day23-s04",
+   "ja": "かなしいですか。",
+   "ar": "إنت زعلان؟",
+   "bytes": 11712
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "ja-a1-day23-s05",
+   "ja": "しんぱいしないでください。",
+   "ar": "متقلقش",
+   "bytes": 15168
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "ja-a1-day23-s06",
+   "ja": "わたしもおなじきもちです。",
+   "ar": "أنا حاسس نفس الإحساس",
+   "bytes": 21312
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "ja-a1-day23-s07",
+   "ja": "おこっていますか。",
+   "ar": "إنت متضايق؟",
+   "bytes": 12672
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "ja-a1-day23-s08",
+   "ja": "すこしねむいです。",
+   "ar": "عندي نعاس شوية",
+   "bytes": 14592
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "ja-a1-day23-s09",
+   "ja": "こわいです。",
+   "ar": "أنا خايف",
+   "bytes": 13632
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "ja-a1-day23-s10",
+   "ja": "だいじょうぶ、しんぱいしないで。",
+   "ar": "متقلقش، كله تمام",
+   "bytes": 19968
+  }
+ ]
+}

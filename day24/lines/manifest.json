@@ -1,0 +1,168 @@
+{
+ "level": "a1",
+ "day": 24,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "ja-a1-day24-s01",
+   "ja": "いらっしゃいませ！",
+   "ar": "أهلاً وسهلاً!",
+   "bytes": 11328
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "ja-a1-day24-s02",
+   "ja": "こんにちは。ふたりです。",
+   "ar": "أهلاً. احنا اتنين",
+   "bytes": 19392
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "ja-a1-day24-s03",
+   "ja": "こちらへどうぞ。",
+   "ar": "اتفضلوا من هنا",
+   "bytes": 13632
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "ja-a1-day24-s04",
+   "ja": "ありがとうございます。メニューをください。",
+   "ar": "شكراً. المنيو من فضلك",
+   "bytes": 29184
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "ja-a1-day24-s05",
+   "ja": "はい、どうぞ。なにになさいますか。",
+   "ar": "اتفضل. تطلبوا إيه؟",
+   "bytes": 27264
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "ja-a1-day24-s06",
+   "ja": "コーヒーをふたつおねがいします。",
+   "ar": "قهوتين من فضلك",
+   "bytes": 29184
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "ja-a1-day24-s07",
+   "ja": "ホットですか。アイスですか。",
+   "ar": "سخنة ولا ساقعة؟",
+   "bytes": 25344
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "ja-a1-day24-s08",
+   "ja": "ホットでおねがいします。",
+   "ar": "سخنة من فضلك",
+   "bytes": 17472
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "ja-a1-day24-s09",
+   "ja": "なにかたべものは。",
+   "ar": "حاجة تاكلوها؟",
+   "bytes": 17088
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "ja-a1-day24-s10",
+   "ja": "ケーキはありますか。",
+   "ar": "عندكم كيكة؟",
+   "bytes": 18048
+  },
+  {
+   "line": 11,
+   "file": "day24-line011.mp3",
+   "sentence_id": "ja-a1-day24-s11",
+   "ja": "はい、チーズケーキがあります。",
+   "ar": "أيوه، في تشيز كيك",
+   "bytes": 27072
+  },
+  {
+   "line": 12,
+   "file": "day24-line012.mp3",
+   "sentence_id": "ja-a1-day24-s12",
+   "ja": "じゃあ、チーズケーキをひとつください。",
+   "ar": "طيب، إديني تشيز كيك واحدة",
+   "bytes": 28992
+  },
+  {
+   "line": 13,
+   "file": "day24-line013.mp3",
+   "sentence_id": "ja-a1-day24-s13",
+   "ja": "かしこまりました。",
+   "ar": "تحت أمرك",
+   "bytes": 14592
+  },
+  {
+   "line": 14,
+   "file": "day24-line014.mp3",
+   "sentence_id": "ja-a1-day24-s14",
+   "ja": "ここはとてもしずかですね。",
+   "ar": "المكان هادي أوي",
+   "bytes": 25728
+  },
+  {
+   "line": 15,
+   "file": "day24-line015.mp3",
+   "sentence_id": "ja-a1-day24-s15",
+   "ja": "はい、よくここでべんきょうします。",
+   "ar": "أيوه، بذاكر هنا كتير",
+   "bytes": 26112
+  },
+  {
+   "line": 16,
+   "file": "day24-line016.mp3",
+   "sentence_id": "ja-a1-day24-s16",
+   "ja": "いいですね。わたしもしゅくだいをします。",
+   "ar": "حلو. أنا كمان هعمل الواجب",
+   "bytes": 28992
+  },
+  {
+   "line": 17,
+   "file": "day24-line017.mp3",
+   "sentence_id": "ja-a1-day24-s17",
+   "ja": "おまちどうさまです。コーヒーとケーキです。",
+   "ar": "اتفضلوا. القهوة والكيكة",
+   "bytes": 30912
+  },
+  {
+   "line": 18,
+   "file": "day24-line018.mp3",
+   "sentence_id": "ja-a1-day24-s18",
+   "ja": "ありがとうございます。おいしそうです！",
+   "ar": "شكراً. شكله حلو!",
+   "bytes": 24384
+  },
+  {
+   "line": 19,
+   "file": "day24-line019.mp3",
+   "sentence_id": "ja-a1-day24-s19",
+   "ja": "ごゆっくりどうぞ。",
+   "ar": "خدوا وقتكم",
+   "bytes": 13824
+  },
+  {
+   "line": 20,
+   "file": "day24-line020.mp3",
+   "sentence_id": "ja-a1-day24-s20",
+   "ja": "おかいけいをおねがいします。",
+   "ar": "الحساب من فضلك",
+   "bytes": 21504
+  }
+ ]
+}
