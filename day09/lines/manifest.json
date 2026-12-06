@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "ja-a1-day09-s01",
+   "ja": "みずがのみたいです。",
+   "ar": "عايز أشرب مية",
+   "bytes": 17088
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "ja-a1-day09-s02",
+   "ja": "わたしはおちゃをのむのがすきです。",
+   "ar": "بحب أشرب شاي",
+   "bytes": 27072
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "ja-a1-day09-s03",
+   "ja": "あさごはんをたべましたか。",
+   "ar": "فطرت؟",
+   "bytes": 17664
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "ja-a1-day09-s04",
+   "ja": "わたしはごはんととりにくをたべます。",
+   "ar": "باكل رز وفراخ",
+   "bytes": 24384
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "ja-a1-day09-s05",
+   "ja": "わたしはぶたにくをたべません。",
+   "ar": "مباكلش لحم خنزير",
+   "bytes": 22272
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "ja-a1-day09-s06",
+   "ja": "これはとてもおいしいです。",
+   "ar": "ده طعمه حلو أوي",
+   "bytes": 18624
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "ja-a1-day09-s07",
+   "ja": "コーヒーをいっぱいください。",
+   "ar": "عايز كوباية قهوة",
+   "bytes": 14592
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "ja-a1-day09-s08",
+   "ja": "なにをたべたいですか。",
+   "ar": "عايز تاكل إيه؟",
+   "bytes": 17664
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "ja-a1-day09-s09",
+   "ja": "おなかがすきました。",
+   "ar": "أنا جعان",
+   "bytes": 14784
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "ja-a1-day09-s10",
+   "ja": "のどがかわきました。",
+   "ar": "أنا عطشان",
+   "bytes": 15168
+  }
+ ]
+}

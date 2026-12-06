@@ -1,0 +1,168 @@
+{
+ "level": "a1",
+ "day": 12,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "ja-a1-day12-s01",
+   "ja": "すみません、このシャツはいくらですか。",
+   "ar": "لو سمحت، القميص ده بكام؟",
+   "bytes": 28224
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "ja-a1-day12-s02",
+   "ja": "それはせんえんです。",
+   "ar": "ده بألف ين",
+   "bytes": 19392
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "ja-a1-day12-s03",
+   "ja": "ちょっとたかいですね。",
+   "ar": "غالي شوية",
+   "bytes": 23808
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "ja-a1-day12-s04",
+   "ja": "でも、とてもいいですよ。",
+   "ar": "بس ده حلو أوي",
+   "bytes": 21312
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "ja-a1-day12-s05",
+   "ja": "じゃあ、これをください。",
+   "ar": "طيب، إديني ده",
+   "bytes": 18624
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "ja-a1-day12-s06",
+   "ja": "サイズはだいじょうぶですか。",
+   "ar": "المقاس تمام؟",
+   "bytes": 18432
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "ja-a1-day12-s07",
+   "ja": "はい、だいじょうぶです。",
+   "ar": "أيوه، تمام",
+   "bytes": 19392
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "ja-a1-day12-s08",
+   "ja": "ほかのいろもありますよ。",
+   "ar": "في ألوان تانية كمان",
+   "bytes": 17088
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "ja-a1-day12-s09",
+   "ja": "あおはありますか。",
+   "ar": "في أزرق؟",
+   "bytes": 18048
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "ja-a1-day12-s10",
+   "ja": "はい、あおもあります。",
+   "ar": "أيوه، في أزرق",
+   "bytes": 19584
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "sentence_id": "ja-a1-day12-s11",
+   "ja": "じゃあ、あおをください。",
+   "ar": "طيب، إديني الأزرق",
+   "bytes": 22272
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "sentence_id": "ja-a1-day12-s12",
+   "ja": "ありがとうございます。せんえんです。",
+   "ar": "شكراً. ألف ين",
+   "bytes": 25344
+  },
+  {
+   "line": 13,
+   "file": "day12-line013.mp3",
+   "sentence_id": "ja-a1-day12-s13",
+   "ja": "カードではらえますか。",
+   "ar": "أقدر أدفع بالكارت؟",
+   "bytes": 17664
+  },
+  {
+   "line": 14,
+   "file": "day12-line014.mp3",
+   "sentence_id": "ja-a1-day12-s14",
+   "ja": "はい、カードでもだいじょうぶです。",
+   "ar": "أيوه، الكارت تمام",
+   "bytes": 22848
+  },
+  {
+   "line": 15,
+   "file": "day12-line015.mp3",
+   "sentence_id": "ja-a1-day12-s15",
+   "ja": "あのう、ふくろもください。",
+   "ar": "لو سمحت، عايز شنطة كمان",
+   "bytes": 20928
+  },
+  {
+   "line": 16,
+   "file": "day12-line016.mp3",
+   "sentence_id": "ja-a1-day12-s16",
+   "ja": "はい、どうぞ。",
+   "ar": "أيوه، اتفضل",
+   "bytes": 11712
+  },
+  {
+   "line": 17,
+   "file": "day12-line017.mp3",
+   "sentence_id": "ja-a1-day12-s17",
+   "ja": "レシートもおねがいします。",
+   "ar": "الفاتورة كمان من فضلك",
+   "bytes": 19008
+  },
+  {
+   "line": 18,
+   "file": "day12-line018.mp3",
+   "sentence_id": "ja-a1-day12-s18",
+   "ja": "もちろんです。こちらです。",
+   "ar": "أكيد. اتفضل",
+   "bytes": 19008
+  },
+  {
+   "line": 19,
+   "file": "day12-line019.mp3",
+   "sentence_id": "ja-a1-day12-s19",
+   "ja": "ありがとうございました。",
+   "ar": "شكراً جزيلاً",
+   "bytes": 15744
+  },
+  {
+   "line": 20,
+   "file": "day12-line020.mp3",
+   "sentence_id": "ja-a1-day12-s20",
+   "ja": "またおこしください！",
+   "ar": "تعالى تاني!",
+   "bytes": 16512
+  }
+ ]
+}
