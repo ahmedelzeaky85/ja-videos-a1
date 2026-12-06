@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 8,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day08-line001.mp3",
+   "sentence_id": "ja-a1-day08-s01",
+   "ja": "いまなんじですか。",
+   "ar": "الساعة كام دلوقتي؟",
+   "bytes": 14208
+  },
+  {
+   "line": 2,
+   "file": "day08-line002.mp3",
+   "sentence_id": "ja-a1-day08-s02",
+   "ja": "いまはちじです。",
+   "ar": "الساعة تمانية دلوقتي",
+   "bytes": 14592
+  },
+  {
+   "line": 3,
+   "file": "day08-line003.mp3",
+   "sentence_id": "ja-a1-day08-s03",
+   "ja": "さんじはんです。",
+   "ar": "الساعة تلاتة ونص",
+   "bytes": 12864
+  },
+  {
+   "line": 4,
+   "file": "day08-line004.mp3",
+   "sentence_id": "ja-a1-day08-s04",
+   "ja": "くじじゅっぷんです。",
+   "ar": "الساعة تسعة وعشرة",
+   "bytes": 15552
+  },
+  {
+   "line": 5,
+   "file": "day08-line005.mp3",
+   "sentence_id": "ja-a1-day08-s05",
+   "ja": "しちじにおきます。",
+   "ar": "بصحى الساعة سبعة",
+   "bytes": 17088
+  },
+  {
+   "line": 6,
+   "file": "day08-line006.mp3",
+   "sentence_id": "ja-a1-day08-s06",
+   "ja": "はちじにかいしゃへいきます。",
+   "ar": "بروح الشغل الساعة تمانية",
+   "bytes": 19968
+  },
+  {
+   "line": 7,
+   "file": "day08-line007.mp3",
+   "sentence_id": "ja-a1-day08-s07",
+   "ja": "じゅうにじにひるごはんをたべます。",
+   "ar": "بتغدى الساعة اتناشر",
+   "bytes": 24384
+  },
+  {
+   "line": 8,
+   "file": "day08-line008.mp3",
+   "sentence_id": "ja-a1-day08-s08",
+   "ja": "かいぎはなんじにはじまりますか。",
+   "ar": "الاجتماع بيبدأ الساعة كام؟",
+   "bytes": 22272
+  },
+  {
+   "line": 9,
+   "file": "day08-line009.mp3",
+   "sentence_id": "ja-a1-day08-s09",
+   "ja": "いまはとてもおそいです。",
+   "ar": "الوقت متأخر أوي دلوقتي",
+   "bytes": 21504
+  },
+  {
+   "line": 10,
+   "file": "day08-line010.mp3",
+   "sentence_id": "ja-a1-day08-s10",
+   "ja": "よるじゅういちじにねます。",
+   "ar": "بنام الساعة حداشر بالليل",
+   "bytes": 21312
+  }
+ ]
+}

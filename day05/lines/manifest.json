@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "ja-a1-day05-s01",
+   "ja": "これはあかいほんです。",
+   "ar": "ده كتاب أحمر",
+   "bytes": 18048
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "ja-a1-day05-s02",
+   "ja": "わたしのかばんはくろいです。",
+   "ar": "شنطتي سودا",
+   "bytes": 24768
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "ja-a1-day05-s03",
+   "ja": "あれはなんですか。",
+   "ar": "ده إيه؟",
+   "bytes": 12288
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "ja-a1-day05-s04",
+   "ja": "これはわたしのけいたいです。",
+   "ar": "ده موبايلي",
+   "bytes": 19584
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "ja-a1-day05-s05",
+   "ja": "つくえのうえにみずがひとつあります。",
+   "ar": "على الترابيزة كوباية مية",
+   "bytes": 25152
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "ja-a1-day05-s06",
+   "ja": "わたしはあおがすきです。",
+   "ar": "بحب الأزرق",
+   "bytes": 20928
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "ja-a1-day05-s07",
+   "ja": "このペンはしろいです。",
+   "ar": "القلم ده أبيض",
+   "bytes": 15744
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "ja-a1-day05-s08",
+   "ja": "くるまはなんいろですか。",
+   "ar": "عربيتك لونها إيه؟",
+   "bytes": 19392
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "ja-a1-day05-s09",
+   "ja": "わたしのくるまはみどりです。",
+   "ar": "عربيتي خضرا",
+   "bytes": 24384
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "ja-a1-day05-s10",
+   "ja": "あのきいろいコップはわたしのです。",
+   "ar": "الكوباية الصفرا دي بتاعتي",
+   "bytes": 23424
+  }
+ ]
+}

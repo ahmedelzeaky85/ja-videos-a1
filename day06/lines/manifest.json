@@ -1,0 +1,168 @@
+{
+ "level": "a1",
+ "day": 6,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day06-line001.mp3",
+   "sentence_id": "ja-a1-day06-s01",
+   "ja": "こんにちは！はじめまして。",
+   "ar": "أهلاً! أول مرة نتقابل",
+   "bytes": 22848
+  },
+  {
+   "line": 2,
+   "file": "day06-line002.mp3",
+   "sentence_id": "ja-a1-day06-s02",
+   "ja": "こんにちは！わたしはサラです。",
+   "ar": "أهلاً! أنا سارة",
+   "bytes": 28224
+  },
+  {
+   "line": 3,
+   "file": "day06-line003.mp3",
+   "sentence_id": "ja-a1-day06-s03",
+   "ja": "わたしはアハメドです。よろしくおねがいします。",
+   "ar": "أنا أحمد. تشرفت بمعرفتك",
+   "bytes": 39552
+  },
+  {
+   "line": 4,
+   "file": "day06-line004.mp3",
+   "sentence_id": "ja-a1-day06-s04",
+   "ja": "こちらこそ。おくにはどちらですか。",
+   "ar": "وأنا كمان. إنت من أي بلد؟",
+   "bytes": 26688
+  },
+  {
+   "line": 5,
+   "file": "day06-line005.mp3",
+   "sentence_id": "ja-a1-day06-s05",
+   "ja": "エジプトからきました。",
+   "ar": "أنا من مصر",
+   "bytes": 18048
+  },
+  {
+   "line": 6,
+   "file": "day06-line006.mp3",
+   "sentence_id": "ja-a1-day06-s06",
+   "ja": "ああ、カイロにすんでいますか。",
+   "ar": "آه، ساكن في القاهرة؟",
+   "bytes": 27648
+  },
+  {
+   "line": 7,
+   "file": "day06-line007.mp3",
+   "sentence_id": "ja-a1-day06-s07",
+   "ja": "はい、カイロにすんでいます。サラさんはどこにすんでいますか。",
+   "ar": "أيوه، ساكن في القاهرة. وإنتي ساكنة فين؟",
+   "bytes": 48768
+  },
+  {
+   "line": 8,
+   "file": "day06-line008.mp3",
+   "sentence_id": "ja-a1-day06-s08",
+   "ja": "わたしはとうきょうにすんでいます。",
+   "ar": "أنا ساكنة في طوكيو",
+   "bytes": 25728
+  },
+  {
+   "line": 9,
+   "file": "day06-line009.mp3",
+   "sentence_id": "ja-a1-day06-s09",
+   "ja": "とうきょうはとてもいいところですね。",
+   "ar": "طوكيو حلوة جداً",
+   "bytes": 29568
+  },
+  {
+   "line": 10,
+   "file": "day06-line010.mp3",
+   "sentence_id": "ja-a1-day06-s10",
+   "ja": "にほんごをながいあいだべんきょうしましたか。",
+   "ar": "اتعلمت ياباني مدة طويلة؟",
+   "bytes": 33984
+  },
+  {
+   "line": 11,
+   "file": "day06-line011.mp3",
+   "sentence_id": "ja-a1-day06-s11",
+   "ja": "いいえ、すこしだけべんきょうしました。",
+   "ar": "لأ، اتعلمت شوية بس",
+   "bytes": 27072
+  },
+  {
+   "line": 12,
+   "file": "day06-line012.mp3",
+   "sentence_id": "ja-a1-day06-s12",
+   "ja": "にほんごがじょうずですね！",
+   "ar": "إنت بتتكلم ياباني كويس!",
+   "bytes": 21504
+  },
+  {
+   "line": 13,
+   "file": "day06-line013.mp3",
+   "sentence_id": "ja-a1-day06-s13",
+   "ja": "ありがとうございます。まだとてもむずかしいです。",
+   "ar": "شكراً. لسه صعب عليّ كتير",
+   "bytes": 36672
+  },
+  {
+   "line": 14,
+   "file": "day06-line014.mp3",
+   "sentence_id": "ja-a1-day06-s14",
+   "ja": "だいじょうぶですよ。ゆっくりでいいです。",
+   "ar": "مفيش مشكلة. على مهلك",
+   "bytes": 24384
+  },
+  {
+   "line": 15,
+   "file": "day06-line015.mp3",
+   "sentence_id": "ja-a1-day06-s15",
+   "ja": "おしごとはなんですか。",
+   "ar": "بتعملي إيه في الشغل؟",
+   "bytes": 24384
+  },
+  {
+   "line": 16,
+   "file": "day06-line016.mp3",
+   "sentence_id": "ja-a1-day06-s16",
+   "ja": "わたしはがくせいです。だいがくにいっています。",
+   "ar": "أنا طالبة. بروح الجامعة",
+   "bytes": 39552
+  },
+  {
+   "line": 17,
+   "file": "day06-line017.mp3",
+   "sentence_id": "ja-a1-day06-s17",
+   "ja": "ああ、そうですか。わたしはかいしゃいんです。",
+   "ar": "آه، تمام. أنا موظف",
+   "bytes": 31872
+  },
+  {
+   "line": 18,
+   "file": "day06-line018.mp3",
+   "sentence_id": "ja-a1-day06-s18",
+   "ja": "にほんにどのくらいいますか。",
+   "ar": "هتقعد في اليابان قد إيه؟",
+   "bytes": 24384
+  },
+  {
+   "line": 19,
+   "file": "day06-line019.mp3",
+   "sentence_id": "ja-a1-day06-s19",
+   "ja": "あとひとはくいます。",
+   "ar": "هقعد كمان شهر",
+   "bytes": 23424
+  },
+  {
+   "line": 20,
+   "file": "day06-line020.mp3",
+   "sentence_id": "ja-a1-day06-s20",
+   "ja": "たのしんでくださいね！",
+   "ar": "استمتع بوقتك!",
+   "bytes": 13824
+  }
+ ]
+}
