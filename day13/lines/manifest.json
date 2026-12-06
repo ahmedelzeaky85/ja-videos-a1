@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "ja-a1-day13-s01",
+   "ja": "えきはどこですか。",
+   "ar": "المحطة فين؟",
+   "bytes": 13824
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "ja-a1-day13-s02",
+   "ja": "まっすぐいってください。",
+   "ar": "امشي على طول",
+   "bytes": 14592
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "ja-a1-day13-s03",
+   "ja": "みぎにまがってください。",
+   "ar": "لف يمين",
+   "bytes": 16128
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "ja-a1-day13-s04",
+   "ja": "ひだりにまがってください。",
+   "ar": "لف شمال",
+   "bytes": 17664
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "ja-a1-day13-s05",
+   "ja": "コンビニはちかくにありますか。",
+   "ar": "في سوبر ماركت قريب؟",
+   "bytes": 22272
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "ja-a1-day13-s06",
+   "ja": "ここからちかいです。",
+   "ar": "قريب من هنا",
+   "bytes": 13824
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "ja-a1-day13-s07",
+   "ja": "あるいてごふんです。",
+   "ar": "خمس دقايق مشي",
+   "bytes": 38592
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "ja-a1-day13-s08",
+   "ja": "ちょっととおいですね。",
+   "ar": "بعيد شوية",
+   "bytes": 12672
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "ja-a1-day13-s09",
+   "ja": "ちずをみせてください。",
+   "ar": "وريني الخريطة",
+   "bytes": 16512
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "ja-a1-day13-s10",
+   "ja": "タクシーでいきます。",
+   "ar": "هروح بالتاكسي",
+   "bytes": 15744
+  }
+ ]
+}
