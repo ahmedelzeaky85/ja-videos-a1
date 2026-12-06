@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "ja-a1-day29-s01",
+   "ja": "おはようございます。きょうもげんきです。",
+   "ar": "صباح الخير. أنا كويس النهارده كمان",
+   "bytes": 24192
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "ja-a1-day29-s02",
+   "ja": "わたしはアハメドです。エジプトからきました。",
+   "ar": "أنا أحمد. جيت من مصر",
+   "bytes": 28608
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "ja-a1-day29-s03",
+   "ja": "かぞくはよにんです。",
+   "ar": "عيلتي أربعة",
+   "bytes": 20928
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "ja-a1-day29-s04",
+   "ja": "まいにちでんしゃでしごとにいきます。",
+   "ar": "كل يوم بروح الشغل بالقطر",
+   "bytes": 20928
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "ja-a1-day29-s05",
+   "ja": "にほんごをべんきょうしています。",
+   "ar": "بتعلم ياباني",
+   "bytes": 16704
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "ja-a1-day29-s06",
+   "ja": "すこしはなせます。",
+   "ar": "أعرف أتكلم شوية",
+   "bytes": 13632
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "ja-a1-day29-s07",
+   "ja": "きのうともだちとごはんをたべました。",
+   "ar": "إمبارح أكلت مع صحابي",
+   "bytes": 23232
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "ja-a1-day29-s08",
+   "ja": "あしたはあめがふるでしょう。",
+   "ar": "بكرة غالباً هتمطر",
+   "bytes": 16128
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "ja-a1-day29-s09",
+   "ja": "しゅうまつはうちでやすみます。",
+   "ar": "الويك إند هستريح في البيت",
+   "bytes": 24192
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "ja-a1-day29-s10",
+   "ja": "これからもがんばります。",
+   "ar": "هكمل اجتهاد",
+   "bytes": 16704
+  }
+ ]
+}
