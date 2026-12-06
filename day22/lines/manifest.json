@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "ja-a1-day22-s01",
+   "ja": "あたまがいたいです。",
+   "ar": "عندي صداع",
+   "bytes": 20928
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "ja-a1-day22-s02",
+   "ja": "おなかがいたいです。",
+   "ar": "بطني بتوجعني",
+   "bytes": 16128
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "ja-a1-day22-s03",
+   "ja": "かぜをひきました。",
+   "ar": "اتمرضت برد",
+   "bytes": 12672
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "ja-a1-day22-s04",
+   "ja": "びょういんへいきます。",
+   "ar": "هروح المستشفى",
+   "bytes": 13824
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "ja-a1-day22-s05",
+   "ja": "くすりをのみました。",
+   "ar": "خدت دوا",
+   "bytes": 17472
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "ja-a1-day22-s06",
+   "ja": "よくねてください。",
+   "ar": "نام كويس",
+   "bytes": 14784
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "ja-a1-day22-s07",
+   "ja": "だいじょうぶですか。",
+   "ar": "إنت كويس؟",
+   "bytes": 11904
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "ja-a1-day22-s08",
+   "ja": "げんきになりました。",
+   "ar": "بقيت كويس",
+   "bytes": 14592
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "ja-a1-day22-s09",
+   "ja": "すこしやすみます。",
+   "ar": "هستريح شوية",
+   "bytes": 13632
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "ja-a1-day22-s10",
+   "ja": "おだいじに。",
+   "ar": "سلامتك",
+   "bytes": 9792
+  }
+ ]
+}

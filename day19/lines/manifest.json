@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "ja-a1-day19-s01",
+   "ja": "わたしのしゅみはおんがくです。",
+   "ar": "هوايتي الموسيقى",
+   "bytes": 22464
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "ja-a1-day19-s02",
+   "ja": "ギターをひきます。",
+   "ar": "بعزف جيتار",
+   "bytes": 13248
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "ja-a1-day19-s03",
+   "ja": "ほんをよむのがすきです。",
+   "ar": "بحب أقرا كتب",
+   "bytes": 18048
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "ja-a1-day19-s04",
+   "ja": "えいがをよくみます。",
+   "ar": "بتفرج على أفلام كتير",
+   "bytes": 16128
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "ja-a1-day19-s05",
+   "ja": "スポーツをしますか。",
+   "ar": "بتلعب رياضة؟",
+   "bytes": 14208
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "ja-a1-day19-s06",
+   "ja": "サッカーがすきです。",
+   "ar": "بحب الكورة",
+   "bytes": 13824
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "ja-a1-day19-s07",
+   "ja": "りょこうがすきです。",
+   "ar": "بحب السفر",
+   "bytes": 14208
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "ja-a1-day19-s08",
+   "ja": "しゃしんをとるのがすきです。",
+   "ar": "بحب أصور",
+   "bytes": 17088
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "ja-a1-day19-s09",
+   "ja": "にほんごをべんきょうするのがたのしいです。",
+   "ar": "دراسة الياباني ممتعة",
+   "bytes": 29568
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "ja-a1-day19-s10",
+   "ja": "しゅみはなんですか。",
+   "ar": "هوايتك إيه؟",
+   "bytes": 13824
+  }
+ ]
+}
